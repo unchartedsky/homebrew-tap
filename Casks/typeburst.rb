@@ -1,6 +1,6 @@
 cask "typeburst" do
-  version "0.3.2,37"
-  sha256 "87b44ac8eecfdb7bd24f982d163b7eb16df947355c7a025c5e23ccaecd8c8907"
+  version "0.3.3,38"
+  sha256 "c83d721e256afdc44effc7d22c68d00b47f5da81154497eaf1f5bcd845c5ff83"
 
   url "https://unchartedsky.com/typeburst/Typeburst-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Typeburst"
